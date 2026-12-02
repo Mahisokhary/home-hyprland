@@ -70,6 +70,6 @@
 		"format-icons": {
 			"default": ["", "", " "]
 		},
-		"on-click": "pavucontrol"
+		"on-click": "XDG_CONFIG_HOME='' pavucontrol"
 	},
 }
